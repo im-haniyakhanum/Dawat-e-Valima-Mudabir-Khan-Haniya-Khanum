@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Valima Invitation | Mudabir Khan & Haniya Khanum</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    background:
+    radial-gradient(circle at top,#fff8ee,#f6efdf,#eee3cd);
+    color:#222;
+}
+
+/* OPEN SCREEN */
+
+.opening-screen{
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    radial-gradient(circle at top,#fff8ef,#f4ead8,#eadcc0);
+    transition:1s ease;
+}
+
+.royal-box{
+    text-align:center;
+    animation:fadeIn 1.5s ease;
+    padding:20px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.royal-title{
+    font-family:'Great Vibes',cursive;
+    font-size:78px;
+    color:#b9922e;
+    text-shadow:0 0 20px rgba(212,175,55,0.2);
+}
+
+.royal-subtitle{
+    margin-top:10px;
+    font-size:22px;
+    letter-spacing:2px;
+    color:#444;
+}
+
+.open-btn{
+    margin-top:40px;
+    border:none;
+    padding:18px 42px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:600;
+    background:linear-gradient(135deg,#d4af37,#f6e27a,#c99b2d);
+    color:#222;
+    transition:0.4s ease;
+    box-shadow:0 12px 35px rgba(212,175,55,0.35);
+}
+
+.open-btn:hover{
+    transform:translateY(-4px) scale(1.03);
+}
+
+/* MAIN CARD */
+
+.main-wrapper{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+}
+
+.card{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,0.88);
+    backdrop-filter:blur(8px);
+    border-radius:30px;
+    padding:60px 45px;
+    position:relative;
+    overflow:hidden;
+    border:2px solid rgba(212,175,55,0.35);
+    box-shadow:
+    0 15px 50px rgba(0,0,0,0.1);
+    opacity:0;
+    transform:scale(0.95);
+    transition:1s ease;
+}
+
+/* Inner Border */
+
+.card::before{
+    content:'';
+    position:absolute;
+    inset:12px;
+    border:1px solid rgba(212,175,55,0.45);
+    border-radius:22px;
+}
+
+/* Decorative Glow */
+
+.card::after{
+    content:'';
+    position:absolute;
+    width:400px;
+    height:400px;
+    background:rgba(212,175,55,0.06);
+    border-radius:50%;
+    top:-150px;
+    right:-120px;
+    filter:blur(30px);
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    text-align:center;
+}
+
+.bismillah{
+    font-size:18px;
+    color:#7b6845;
+    line-height:1.7;
+}
+
+.main-heading{
+    margin-top:18px;
+    font-size:58px;
+    font-family:'Cormorant Garamond',serif;
+    color:#b9922e;
+    font-weight:700;
+    animation:glow 3s infinite;
+}
+
+@keyframes glow{
+    0%,100%{
+        text-shadow:0 0 10px rgba(212,175,55,0.15);
+    }
+    50%{
+        text-shadow:0 0 24px rgba(212,175,55,0.4);
+    }
+}
+
+.host{
+    margin-top:18px;
+    line-height:1.8;
+    font-size:19px;
+}
+
+.invite-text{
+    margin-top:32px;
+    font-size:26px;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.names{
+    margin-top:45px;
+}
+
+.name{
+    font-family:'Great Vibes',cursive;
+    font-size:78px;
+    color:#111;
+    line-height:1.3;
+    position:relative;
+}
+
+.with{
+    font-size:30px;
+    color:#b9922e;
+    margin:12px 0;
+    font-family:'Cormorant Garamond',serif;
+}
+
+.family{
+    margin-top:10px;
+    line-height:2;
+    font-size:15px;
+    color:#555;
+}
+
+.section-title{
+    margin-top:50px;
+    font-size:60px;
+    color:#b9922e;
+    font-family:'Great Vibes',cursive;
+}
+
+.details{
+    margin-top:20px;
+    line-height:2;
+    font-size:20px;
+}
+
+.highlight{
+    font-weight:700;
+    color:#111;
+}
+
+/* BUTTONS */
+
+.action-buttons{
+    margin-top:40px;
+    display:flex;
+    gap:18px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.action-btn{
+    text-decoration:none;
+    padding:16px 32px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#d4af37,#f7e28c,#c79628);
+    color:#222;
+    font-weight:600;
+    transition:0.4s ease;
+    box-shadow:0 10px 25px rgba(212,175,55,0.28);
+}
+
+.action-btn:hover{
+    transform:translateY(-4px);
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:45px;
+    font-size:28px;
+    font-family:'Cormorant Garamond',serif;
+    color:#b9922e;
+    font-weight:700;
+}
+
+/* FLOATING SPARKLES */
+
+.sparkle{
+    position:absolute;
+    width:6px;
+    height:6px;
+    background:#d4af37;
+    border-radius:50%;
+    opacity:0.5;
+    animation:sparkle 4s linear infinite;
+}
+
+.sparkle:nth-child(1){
+    top:15%;
+    left:12%;
+}
+
+.sparkle:nth-child(2){
+    top:28%;
+    right:15%;
+    animation-delay:1s;
+}
+
+.sparkle:nth-child(3){
+    bottom:20%;
+    left:18%;
+    animation-delay:2s;
+}
+
+.sparkle:nth-child(4){
+    bottom:15%;
+    right:22%;
+    animation-delay:3s;
+}
+
+@keyframes sparkle{
+    0%,100%{
+        transform:scale(1);
+        opacity:0.4;
+    }
+    50%{
+        transform:scale(2.4);
+        opacity:1;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .royal-title{
+        font-size:52px;
+    }
+
+    .main-heading{
+        font-size:42px;
+    }
+
+    .name{
+        font-size:52px;
+    }
+
+    .section-title{
+        font-size:42px;
+    }
+
+    .details{
+        font-size:17px;
+    }
+
+    .card{
+        padding:45px 22px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- OPENING SCREEN -->
+
+<div class="opening-screen" id="openingScreen">
+
+    <div class="royal-box">
+
+        <h1 class="royal-title">
+            Valima Invitation
+        </h1>
+
+        <p class="royal-subtitle">
+            Mudabir Khan & Haniya Khanum
+        </p>
+
+        <button class="open-btn" onclick="openInvite()">
+            ✨ Open Invitation
+        </button>
+
+    </div>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-wrapper">
+
+<div class="card" id="inviteCard">
+
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+
+    <div class="content">
+
+        <div class="bismillah">
+            In the Name of ALLAH <br>
+            The Most Beneficent, The Most Merciful
+        </div>
+
+        <div class="main-heading">
+            Valima Reception
+        </div>
+
+        <div class="host">
+            Mrs. & Mr. B.R. Shoaib Khan <br>
+            <span style="color:#b9922e;">Silk Merchant</span>
+        </div>
+
+        <div class="invite-text">
+            Cordially invite you on the occasion of the Valima Reception of our beloved children
+        </div>
+
+        <div class="names">
+
+            <div class="name">
+                Mudabir Khan
+            </div>
+
+            <div class="with">with</div>
+
+            <div class="name">
+                Haniya Khanum
+            </div>
+
+            <div class="family">
+
+                Paternal Grand S/o Late B. Rauf Khan Saheb <br>
+                Maternal Grand S/o Late Hyder Khan Saheb <br><br>
+
+                D/o Mrs. & Mr. Yarab Khan <br>
+                Paternal Grand D/o Late Azeez Khan Saheb <br>
+                Maternal Grand D/o Late Syed Sanaulla Saheb
+
+            </div>
+
+        </div>
+
+        <div class="section-title">
+            Reception Details
+        </div>
+
+        <div class="details">
+
+            Insha Allah On Sunday the 
+            <span class="highlight">14th June 2026</span> <br>
+
+            (27th Zil Hijja 1447 Hijri) <br><br>
+
+            Venue :
+            <span class="highlight">S.A. Palace</span> <br>
+
+            Santhegate, Old Madras Road, NH-75, <br>
+            Kolar Road, Hosakote <br>
+            Bangalore Rural Dist. - 562114 <br><br>
+
+            Dinner :
+            <span class="highlight">7:30 p.m. onwards</span>
+
+        </div>
+
+        <!-- BUTTONS -->
+
+        <div class="action-buttons">
+
+            <!-- GOOGLE MAP -->
+
+            <a 
+            class="action-btn"
+            href="https://maps.google.com/?q=SA+Palace+Hosakote"
+            target="_blank">
+
+            📍 View Location
+
+            </a>
+
+            <!-- SAVE THE DATE -->
+
+            <a 
+            class="action-btn"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Valima+Reception+-+Mudabir+Khan+%26+Haniya+Khanum&dates=20260614T140000Z/20260614T170000Z&details=Valima+Reception+at+S.A.+Palace,+Hosakote&location=S.A.+Palace,+Hosakote"
+            target="_blank">
+
+            💫 Save The Date
+
+            </a>
+
+        </div>
+
+        <div class="footer">
+            We Seek Your Blessings & Presence
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+<script>
+
+function openInvite(){
+
+    document.getElementById("openingScreen").style.opacity = "0";
+
+    setTimeout(() => {
+
+        document.getElementById("openingScreen").style.display = "none";
+
+        document.getElementById("inviteCard").style.opacity = "1";
+        document.getElementById("inviteCard").style.transform = "scale(1)";
+
+    },800);
+
+}
+
+</script>
+
+</body>
+</html>
